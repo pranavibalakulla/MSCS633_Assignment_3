@@ -1,0 +1,7 @@
+Django==6.0.6
+ChatterBot==1.2.14
+spacy==3.8.14
+SQLAlchemy==2.0.51
+mathparse==0.2.8
+python-dateutil==2.9.0.post0
+tqdm==4.68.3
